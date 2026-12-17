@@ -1,0 +1,4 @@
+Open the chart from the signed-in GA6 assignment page. Copy the assignment
+ID displayed on the chart. Hover over each bar and record the date code
+and exact revenue from its tooltip. Remove dollar signs and commas before
+saving each reading as an integer in report.json. Omit any unread values.
